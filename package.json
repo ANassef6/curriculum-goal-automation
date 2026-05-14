@@ -1,0 +1,22 @@
+{
+  "name": "curriculum-goal-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright automation for portal curriculum Add goal workflow",
+  "scripts": {
+    "bootstrap-auth": "tsx scripts/bootstrap-auth.ts",
+    "add-goals": "tsx scripts/add-goals.ts",
+    "postinstall": "playwright install chromium",
+    "backup": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-zip.ps1 -Mode backup",
+    "package:portable": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/package-zip.ps1 -Mode portable"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

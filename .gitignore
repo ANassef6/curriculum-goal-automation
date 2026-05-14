@@ -1,0 +1,10 @@
+node_modules/
+storageState.json
+.env
+.env.*
+playwright-report/
+test-results/
+*.log
+.DS_Store
+dist/
+Run.txt
